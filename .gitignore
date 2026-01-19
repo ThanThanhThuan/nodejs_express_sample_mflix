@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+package-lock.json # Optional: Keep this if you want to lock versions, ignore if you don't. usually recommmended to commit it.
+
+# Environment variables (CRITICAL)
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE/Editor settings
+.vscode/
+.idea/
+
+# Testing
+coverage/
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
